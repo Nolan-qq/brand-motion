@@ -1,0 +1,4 @@
+interface:
+  display_name: "动态品牌短片"
+  short_description: "用粗线插画、动态大字、实物摄影和切分节奏设计品牌片，制作分镜、配乐与剪辑标记"
+  default_prompt: "用 $brand-motion 为我的品牌写一条 24 秒无剧情短片，列出每一镜的画面、动效和音乐落点。"
